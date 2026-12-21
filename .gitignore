@@ -1,0 +1,23 @@
+# Python / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Environments
+.venv/
+venv/
+env/
+
+# ML training artifacts
+catboost_info/
+*.ckpt
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.tmp
